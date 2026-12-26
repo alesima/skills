@@ -7,7 +7,13 @@ free to adapt.
 
 ## Install
 
-Copy any skill folder into your OpenCode skills directory:
+Via skills.sh (all 37 skills, one command):
+
+```sh
+npx skills@latest add alesima/skills
+```
+
+Or copy any skill folder into your OpenCode skills directory:
 
 ```sh
 # global (all projects)
