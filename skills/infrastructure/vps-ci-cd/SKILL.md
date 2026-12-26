@@ -1,6 +1,7 @@
 ---
 name: vps-ci-cd
-description: CI/CD with GitHub Actions for apps on your VPS. Pipeline pattern (test job gates deploy job), static-export variant, dedicated CI SSH key, required secrets, lockfile sync gotchas, reading run logs, manual redeploy fallback. Use for "configure ci/cd", "setup deploy action", pipeline failures, or automating VPS deploys.
+description: CI/CD with GitHub Actions for apps on your VPS (test gates deploy, dedicated CI key, healthchecks).
+disable-model-invocation: true
 ---
 
 # VPS CI/CD (GitHub Actions → your VPS)

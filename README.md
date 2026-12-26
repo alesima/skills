@@ -37,6 +37,7 @@ trigger in the description matches.
 | [dry](skills/engineering/dry/SKILL.md) | Don't Repeat Yourself: duplicate knowledge and the rule of three |
 | [grasp](skills/engineering/grasp/SKILL.md) | GRASP principles for assigning responsibilities (expert, creator, controller, coupling/cohesion) |
 | [yagni](skills/engineering/yagni/SKILL.md) | Build only for today's requirements; seams and tests instead of speculative generality |
+| [separation-of-concerns](skills/engineering/separation-of-concerns/SKILL.md) | One reason to change per module: layers (transport/domain/persistence), dependency direction, SRP in context |
 | [refactoring](skills/engineering/refactoring/SKILL.md) | Behavior-preserving restructuring in small, reversible, test-protected steps |
 | [api-design](skills/engineering/api-design/SKILL.md) | Resource-oriented APIs: status codes, one error shape, pagination, idempotency, versioning |
 | [security-basics](skills/engineering/security-basics/SKILL.md) | App-layer security floor: access control, injection, secrets, hashing, dependency hygiene |
@@ -44,9 +45,10 @@ trigger in the description matches.
 
 ## Infrastructure
 
-Model-invoked — generalized from production VPS/Proxmox operations
-(placeholders like `<your-vps-ip>` and `example.com` are meant to be
-replaced with your own values).
+Generalized from production VPS/Proxmox operations (placeholders like
+`<your-vps-ip>` and `example.com` are meant to be replaced with your
+own values). The three deploy skills are user-invoked — type the name
+to start a deploy; the rest are model-invoked.
 
 | Skill | What it does |
 | --- | --- |

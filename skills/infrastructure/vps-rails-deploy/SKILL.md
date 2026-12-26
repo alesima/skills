@@ -1,6 +1,7 @@
 ---
 name: vps-rails-deploy
-description: Deploy Rails apps to your VPS (Ubuntu + nginx) as systemd services with SQLite + Puma + nginx reverse proxy + HTTPS. Use for Rails deploys, "deploy rails", "system service", or updating an app deployed this way.
+description: Deploy Rails apps to your VPS (Ubuntu + nginx, systemd, SQLite + Puma, HTTPS).
+disable-model-invocation: true
 ---
 
 # VPS Deploy Rails

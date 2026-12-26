@@ -1,6 +1,7 @@
 ---
 name: vps-static-deploy
-description: Deploy static websites to your VPS (nginx, rsync, Let's Encrypt, Cloudflare). Use when publishing, updating, republishing a site, or adding a new domain/site.
+description: Deploy static websites to your VPS (nginx, rsync, Let's Encrypt, Cloudflare).
+disable-model-invocation: true
 ---
 
 # VPS Static Deploy
