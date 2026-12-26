@@ -11,7 +11,7 @@ multi-page site with local SEO, GEO and AEO, served by nginx on
 `ubuntu@<your-vps-ip>`.
 
 To **optimize** an existing Next.js site, use `static-perf`. To
-**publish**, follow your VPS deploy process (rsync + nginx + Cloudflare purge). This skill is the zero-to-live path.
+**publish**, follow the `vps-static-deploy` skill (rsync + nginx + Cloudflare purge). This skill is the zero-to-live path.
 
 ## Steps
 

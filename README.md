@@ -33,6 +33,33 @@ trigger in the description matches.
 | [nextjs-static-site](skills/engineering/nextjs-static-site/SKILL.md) | Migrate a legacy one-page site to a multi-page Next.js static export with SEO/GEO/AEO |
 | [static-perf](skills/engineering/static-perf/SKILL.md) | Performance, SEO and GEO playbook for Next.js static-export sites (Lighthouse, nginx, Cloudflare) |
 | [umami-analytics](skills/engineering/umami-analytics/SKILL.md) | Self-hosted Umami analytics: Docker Compose, nginx vhost, tracker script, custom events |
+| [system-design](skills/engineering/system-design/SKILL.md) | Design a system on one page: constraints, components, failure modes, trade-offs, ADRs |
+| [dry](skills/engineering/dry/SKILL.md) | Don't Repeat Yourself: duplicate knowledge and the rule of three |
+| [grasp](skills/engineering/grasp/SKILL.md) | GRASP principles for assigning responsibilities (expert, creator, controller, coupling/cohesion) |
+| [yagni](skills/engineering/yagni/SKILL.md) | Build only for today's requirements; seams and tests instead of speculative generality |
+| [refactoring](skills/engineering/refactoring/SKILL.md) | Behavior-preserving restructuring in small, reversible, test-protected steps |
+| [api-design](skills/engineering/api-design/SKILL.md) | Resource-oriented APIs: status codes, one error shape, pagination, idempotency, versioning |
+| [security-basics](skills/engineering/security-basics/SKILL.md) | App-layer security floor: access control, injection, secrets, hashing, dependency hygiene |
+| [performance-basics](skills/engineering/performance-basics/SKILL.md) | Evidence-first performance: budgets, measured hotspots, caches with owners |
+
+## Infrastructure
+
+Model-invoked — generalized from production VPS/Proxmox operations
+(placeholders like `<your-vps-ip>` and `example.com` are meant to be
+replaced with your own values).
+
+| Skill | What it does |
+| --- | --- |
+| [vps-static-deploy](skills/infrastructure/vps-static-deploy/SKILL.md) | Deploy static sites to a VPS: key-only SSH, rsync permission dance, nginx vhost + certbot, origin≠edge verification |
+| [vps-rails-deploy](skills/infrastructure/vps-rails-deploy/SKILL.md) | Deploy Rails apps (SQLite + Puma + systemd + nginx) to a VPS, with the prod gotchas that bite |
+| [vps-ci-cd](skills/infrastructure/vps-ci-cd/SKILL.md) | GitHub Actions pipelines for VPS apps: test gates deploy, dedicated CI key, lockfile sync, manual fallback |
+| [vps-hardening](skills/infrastructure/vps-hardening/SKILL.md) | Harden an Ubuntu + nginx VPS: SSH key-only, UFW, fail2ban, TLS headers, sysctl — with lockout-prevention rules |
+| [vps-observability](skills/infrastructure/vps-observability/SKILL.md) | Localhost-only Netdata on a VPS: nginx/httpcheck/x509 collectors, spike alerts, 5xx runbook |
+| [proxmox-ve-ops](skills/infrastructure/proxmox-ve-ops/SKILL.md) | Operate a Proxmox VE host: guests, snapshots before changes, backup verification, jump-host access |
+| [observability-baseline](skills/infrastructure/observability-baseline/SKILL.md) | The minimum four signals (up, fast, erroring, about-to-fail) and a dashboard usable at 3 a.m. |
+| [alert-design](skills/infrastructure/alert-design/SKILL.md) | Actionable alerts: symptoms over causes, anti-flap thresholds, routing, tuning loop |
+| [sre-outage-triage](skills/infrastructure/sre-outage-triage/SKILL.md) | Layer-by-layer outage triage from edge to data, evidence before hypotheses, rollback first |
+| [sre-backup-verification](skills/infrastructure/sre-backup-verification/SKILL.md) | Prove backups restore: artifact checks, isolated restore drills, measured RPO/RTO |
 
 ## Productivity
 
