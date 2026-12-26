@@ -1,6 +1,6 @@
 ---
 name: sre-runbook-authoring
-description: Write runbooks an operator or agent can execute at 3 a.m. without tribal knowledge: trigger, ordered first checks, decision points, fix and rollback steps, and verify-from-outside. Use when creating runbook docs for alerts or services, or when an incident fix only exists in chat history.
+description: "Write runbooks an operator or agent can execute at 3 a.m. without tribal knowledge: trigger, ordered first checks, decision points, fix and rollback steps, and verify-from-outside. Use when creating runbook docs for alerts or services, or when an incident fix only exists in chat history."
 ---
 
 # Runbook Authoring

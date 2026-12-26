@@ -1,6 +1,6 @@
 ---
 name: refactoring
-description: Refactor safely: change structure without changing behavior, in small reversible steps protected by tests. Use when restructuring code, renaming/moving modules, breaking up god objects, or cleaning duplication without shipping behavior changes.
+description: "Refactor safely: change structure without changing behavior, in small reversible steps protected by tests. Use when restructuring code, renaming/moving modules, breaking up god objects, or cleaning duplication without shipping behavior changes."
 ---
 
 # Refactoring

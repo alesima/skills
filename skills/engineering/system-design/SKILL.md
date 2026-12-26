@@ -1,6 +1,6 @@
 ---
 name: system-design
-description: Design a system before building it: clarify requirements and constraints, sketch components and data flow, name failure modes and trade-offs, decide build vs buy, and record key decisions. Use when starting a service or feature with architectural choices, scaling or integration questions, or when asked to "design the architecture".
+description: "Design a system before building it: clarify requirements and constraints, sketch components and data flow, name failure modes and trade-offs, decide build vs buy, and record key decisions. Use when starting a service or feature with architectural choices, scaling or integration questions, or when asked to \"design the architecture\"."
 ---
 
 # System Design

@@ -1,6 +1,6 @@
 ---
 name: vps-update-lifecycle
-description: Keep a VPS patched safely: unattended security updates, planned package and kernel updates, reboot handling, and post-update verification. Use when updating or patching a server, enabling unattended-upgrades, cleaning old kernels, or after an update breaks a service.
+description: "Keep a VPS patched safely: unattended security updates, planned package and kernel updates, reboot handling, and post-update verification. Use when updating or patching a server, enabling unattended-upgrades, cleaning old kernels, or after an update breaks a service."
 ---
 
 # VPS Update Lifecycle

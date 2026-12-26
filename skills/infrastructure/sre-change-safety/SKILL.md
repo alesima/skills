@@ -1,6 +1,6 @@
 ---
 name: sre-change-safety
-description: Make production changes safely: small batches, reversible steps, pre-agreed rollback triggers, schema expand-contract, and verification from the user vantage point. Use when planning risky deploys, migrations, config or infrastructure changes, or reviewing a release plan.
+description: "Make production changes safely: small batches, reversible steps, pre-agreed rollback triggers, schema expand-contract, and verification from the user vantage point. Use when planning risky deploys, migrations, config or infrastructure changes, or reviewing a release plan."
 ---
 
 # Change Safety

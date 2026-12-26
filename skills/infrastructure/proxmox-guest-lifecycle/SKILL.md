@@ -1,6 +1,6 @@
 ---
 name: proxmox-guest-lifecycle
-description: Manage Proxmox VE guest lifecycle: template-based provisioning, sizing, naming and inventory, disk resize, snapshots before changes, and safe decommissioning. Use when creating, cloning, resizing or destroying VMs or LXCs, or when guests have outgrown their disks or RAM.
+description: "Manage Proxmox VE guest lifecycle: template-based provisioning, sizing, naming and inventory, disk resize, snapshots before changes, and safe decommissioning. Use when creating, cloning, resizing or destroying VMs or LXCs, or when guests have outgrown their disks or RAM."
 ---
 
 # Proxmox Guest Lifecycle

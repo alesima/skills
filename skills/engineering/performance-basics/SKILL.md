@@ -1,6 +1,6 @@
 ---
 name: performance-basics
-description: Improve performance evidence-first: set a budget, measure before optimizing, fix the biggest measured cost (N+1, payload, chatty calls, missing indexes), cache with an invalidation owner, and verify with the same measurement. Use when something is slow, before a launch, or when PageSpeed/latency regresses. (Frontend-specific playbook: static-perf.)
+description: "Improve performance evidence-first: set a budget, measure before optimizing, fix the biggest measured cost (N+1, payload, chatty calls, missing indexes), cache with an invalidation owner, and verify with the same measurement. Use when something is slow, before a launch, or when PageSpeed/latency regresses. (Frontend-specific playbook: static-perf.)"
 ---
 
 # Performance Basics

@@ -1,6 +1,6 @@
 ---
 name: proxmox-network-isolation
-description: Design Proxmox VE guest networking safely: bridge and VLAN segmentation, host firewall default-deny, jump/bastion access to guests, and keeping management interfaces off the public internet. Use when exposing or isolating guest services, setting up a jump host, or auditing who can reach what on a multi-guest host.
+description: "Design Proxmox VE guest networking safely: bridge and VLAN segmentation, host firewall default-deny, jump/bastion access to guests, and keeping management interfaces off the public internet. Use when exposing or isolating guest services, setting up a jump host, or auditing who can reach what on a multi-guest host."
 ---
 
 # Proxmox Network Isolation

@@ -1,6 +1,6 @@
 ---
 name: api-design
-description: Design APIs that stay usable as they grow: resource-oriented HTTP, consistent errors and pagination, idempotency for writes, explicit versioning and deprecation. Use when creating or changing endpoints, publishing a public/internal API contract, or reviewing an API diff.
+description: "Design APIs that stay usable as they grow: resource-oriented HTTP, consistent errors and pagination, idempotency for writes, explicit versioning and deprecation. Use when creating or changing endpoints, publishing a public/internal API contract, or reviewing an API diff."
 ---
 
 # API Design

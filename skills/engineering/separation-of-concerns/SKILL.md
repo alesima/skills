@@ -1,6 +1,6 @@
 ---
 name: separation-of-concerns
-description: Apply separation of concerns: one reason to change per module, clean layers (transport, domain, persistence, cross-cutting), and boundaries that keep volatile details out of core logic. Use when designing module boundaries, untangling a god module, splitting a mixed-responsibility file or service, or reviewing how layers leak into each other.
+description: "Apply separation of concerns: one reason to change per module, clean layers (transport, domain, persistence, cross-cutting), and boundaries that keep volatile details out of core logic. Use when designing module boundaries, untangling a god module, splitting a mixed-responsibility file or service, or reviewing how layers leak into each other."
 ---
 
 # Separation of Concerns

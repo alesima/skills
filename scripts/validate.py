@@ -27,6 +27,25 @@ def frontmatter(path):
     return None
 
 
+def unquoted_colon(path):
+    lines = path.read_text(encoding="utf-8").splitlines()
+    if not lines or lines[0].strip() != "---":
+        return False
+    for line in lines[1:]:
+        if line.strip() == "---":
+            break
+        if line.startswith((" ", "\t")) or ":" not in line:
+            continue
+        key, _, value = line.partition(":")
+        if key.strip() != "description":
+            continue
+        value = value.strip()
+        if value.startswith((">", "|")):
+            return False
+        return ": " in value and not value.startswith(('"', "'"))
+    return False
+
+
 def main():
     errors = []
     skills = sorted(ROOT.glob("skills/*/*/SKILL.md"))
@@ -42,6 +61,8 @@ def main():
             errors.append(f"{path.relative_to(ROOT)}: name={fields.get('name')!r} != folder {folder!r}")
         if not fields.get("description"):
             errors.append(f"{path.relative_to(ROOT)}: empty description")
+        if unquoted_colon(path):
+            errors.append(f"{path.relative_to(ROOT)}: description contains ': ' unquoted — wrap the value in double quotes")
     if errors:
         print("\n".join(errors))
         return 1

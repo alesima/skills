@@ -1,6 +1,6 @@
 ---
 name: early-return
-description: Code style contract for all development work. Use on every implementation, refactor, or review: guard clauses with early returns, no if/else chains, one concern per function, static imports only.
+description: "Code style contract for all development work. Use on every implementation, refactor, or review: guard clauses with early returns, no if/else chains, one concern per function, static imports only."
 ---
 
 # Early Return

@@ -1,6 +1,6 @@
 ---
 name: yagni
-description: Apply YAGNI (You Aren't Gonna Need It): build only for today's requirements, prefer simple code now over speculative generality, and make future change cheap with tests and seams instead of pre-built options. Use when adding config, flags or abstractions "for later", over-engineering a design, or reviewing speculative generality.
+description: "Apply YAGNI (You Aren't Gonna Need It): build only for today's requirements, prefer simple code now over speculative generality, and make future change cheap with tests and seams instead of pre-built options. Use when adding config, flags or abstractions \"for later\", over-engineering a design, or reviewing speculative generality."
 ---
 
 # YAGNI — You Aren't Gonna Need It

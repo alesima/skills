@@ -1,6 +1,6 @@
 ---
 name: sre-postmortem
-description: Write a blameless postmortem after an incident: timeline, impact, trigger vs root cause, contributing factors, and owned action items with verification. Use after outages over ~30 minutes, customer-visible incidents, near-misses, or when asked for an incident report.
+description: "Write a blameless postmortem after an incident: timeline, impact, trigger vs root cause, contributing factors, and owned action items with verification. Use after outages over ~30 minutes, customer-visible incidents, near-misses, or when asked for an incident report."
 ---
 
 # SRE Postmortem

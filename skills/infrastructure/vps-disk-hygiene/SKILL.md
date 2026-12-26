@@ -1,6 +1,6 @@
 ---
 name: vps-disk-hygiene
-description: Diagnose and relieve VPS disk pressure safely: find what is actually consuming space (logs, journals, caches, Docker, app data), rotate and cap growth, and alert before disk-full takes the host down. Use when a VPS disk is full or near-full, deploys fail with no space left, or setting up log/disk hygiene on a new host.
+description: "Diagnose and relieve VPS disk pressure safely: find what is actually consuming space (logs, journals, caches, Docker, app data), rotate and cap growth, and alert before disk-full takes the host down. Use when a VPS disk is full or near-full, deploys fail with no space left, or setting up log/disk hygiene on a new host."
 ---
 
 # VPS Disk Hygiene

@@ -1,6 +1,6 @@
 ---
 name: dry
-description: Apply Don't Repeat Yourself correctly: detect repeated knowledge (not just repeated code), use the rule of three, and abstract at the right seam. Use when duplication appears in a refactor or review, when adding a copy of existing logic, or when deciding whether to extract a helper.
+description: "Apply Don't Repeat Yourself correctly: detect repeated knowledge (not just repeated code), use the rule of three, and abstract at the right seam. Use when duplication appears in a refactor or review, when adding a copy of existing logic, or when deciding whether to extract a helper."
 ---
 
 # DRY — Don't Repeat Yourself

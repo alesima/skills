@@ -1,6 +1,6 @@
 ---
 name: sre-error-budget
-description: Define SLOs and error budgets and use them to balance reliability against delivery speed: pick user-facing indicators, set targets from user tolerance, alert on burn rate, and gate releases when the budget is exhausted. Use when introducing SLOs, asked how reliable is enough, or when reliability and feature pressure conflict.
+description: "Define SLOs and error budgets and use them to balance reliability against delivery speed: pick user-facing indicators, set targets from user tolerance, alert on burn rate, and gate releases when the budget is exhausted. Use when introducing SLOs, asked how reliable is enough, or when reliability and feature pressure conflict."
 ---
 
 # SLOs and Error Budgets

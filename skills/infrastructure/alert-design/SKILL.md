@@ -1,6 +1,6 @@
 ---
 name: alert-design
-description: Design alerts that are actionable: symptom-based thresholds, anti-flap delays, severity routing, and runbook links. Use when creating or tuning monitors/alerts, when an alert fires constantly and gets ignored, or when an incident had no alert at all.
+description: "Design alerts that are actionable: symptom-based thresholds, anti-flap delays, severity routing, and runbook links. Use when creating or tuning monitors/alerts, when an alert fires constantly and gets ignored, or when an incident had no alert at all."
 ---
 
 # Alert Design

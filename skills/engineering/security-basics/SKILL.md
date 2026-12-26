@@ -1,6 +1,6 @@
 ---
 name: security-basics
-description: Apply security fundamentals to any app: validate at boundaries, deny by default, manage secrets, hash passwords properly, prevent injection and broken access control, and log without leaking. Use when touching auth, user input, file uploads, payments, PII, or reviewing an app for obvious holes. (Host hardening itself lives in vps-hardening.)
+description: "Apply security fundamentals to any app: validate at boundaries, deny by default, manage secrets, hash passwords properly, prevent injection and broken access control, and log without leaking. Use when touching auth, user input, file uploads, payments, PII, or reviewing an app for obvious holes. (Host hardening itself lives in vps-hardening.)"
 ---
 
 # Security Basics

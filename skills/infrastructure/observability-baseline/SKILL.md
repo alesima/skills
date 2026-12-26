@@ -1,6 +1,6 @@
 ---
 name: observability-baseline
-description: Establish the minimum viable observability baseline for a VPS or service: uptime and latency probes, error signals, cert-expiry and disk alerts, and a dashboard a human can read at 3 a.m. Use when setting up monitoring for a new host/site, after an outage you couldn't see, or when alerts exist but nobody trusts them.
+description: "Establish the minimum viable observability baseline for a VPS or service: uptime and latency probes, error signals, cert-expiry and disk alerts, and a dashboard a human can read at 3 a.m. Use when setting up monitoring for a new host/site, after an outage you couldn't see, or when alerts exist but nobody trusts them."
 ---
 
 # Observability Baseline
