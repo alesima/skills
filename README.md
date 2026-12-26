@@ -53,7 +53,10 @@ to start a deploy; the rest are model-invoked.
 | Skill | What it does |
 | --- | --- |
 | [alert-design](skills/infrastructure/alert-design/SKILL.md) | Actionable alerts: symptoms over causes, anti-flap thresholds, routing, tuning loop |
+| [grafana](skills/infrastructure/grafana/SKILL.md) | Provisioned dashboards and alerting as code: variables, panel patterns, notification routing |
 | [observability-baseline](skills/infrastructure/observability-baseline/SKILL.md) | The minimum four signals (up, fast, erroring, about-to-fail) and a dashboard usable at 3 a.m. |
+| [opentelemetry](skills/infrastructure/opentelemetry/SKILL.md) | Instrument once, export anywhere: traces/metrics/logs, collector pipelines, sampling |
+| [prometheus](skills/infrastructure/prometheus/SKILL.md) | Scrape jobs, PromQL essentials and gotchas, recording/alerting rules, retention and cardinality |
 | [proxmox-guest-lifecycle](skills/infrastructure/proxmox-guest-lifecycle/SKILL.md) | Provision guests from templates, keep an honest inventory, resize disks and decommission cleanly |
 | [proxmox-network-isolation](skills/infrastructure/proxmox-network-isolation/SKILL.md) | Segment guest networking: zones, default-deny firewall, jump host, proving the reachability matrix |
 | [proxmox-ve-ops](skills/infrastructure/proxmox-ve-ops/SKILL.md) | Operate a Proxmox VE host: guests, snapshots before changes, backup verification, jump-host access |
