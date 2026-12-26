@@ -62,6 +62,14 @@ to start a deploy; the rest are model-invoked.
 | [alert-design](skills/infrastructure/alert-design/SKILL.md) | Actionable alerts: symptoms over causes, anti-flap thresholds, routing, tuning loop |
 | [sre-outage-triage](skills/infrastructure/sre-outage-triage/SKILL.md) | Layer-by-layer outage triage from edge to data, evidence before hypotheses, rollback first |
 | [sre-backup-verification](skills/infrastructure/sre-backup-verification/SKILL.md) | Prove backups restore: artifact checks, isolated restore drills, measured RPO/RTO |
+| [vps-disk-hygiene](skills/infrastructure/vps-disk-hygiene/SKILL.md) | Diagnose disk pressure (logs, journals, caches, Docker) and cap growth before disk-full breaks the host |
+| [vps-update-lifecycle](skills/infrastructure/vps-update-lifecycle/SKILL.md) | Patch a VPS safely: unattended security updates, planned kernel/package upgrades, reboot handling, post-update checks |
+| [proxmox-guest-lifecycle](skills/infrastructure/proxmox-guest-lifecycle/SKILL.md) | Provision guests from templates, keep an honest inventory, resize disks and decommission cleanly |
+| [proxmox-network-isolation](skills/infrastructure/proxmox-network-isolation/SKILL.md) | Segment guest networking: zones, default-deny firewall, jump host, proving the reachability matrix |
+| [sre-postmortem](skills/infrastructure/sre-postmortem/SKILL.md) | Blameless postmortems: evidence timeline, trigger vs root cause, owned action items |
+| [sre-error-budget](skills/infrastructure/sre-error-budget/SKILL.md) | SLOs and error budgets: user-facing indicators, burn-rate alerts, freeze policy when exhausted |
+| [sre-runbook-authoring](skills/infrastructure/sre-runbook-authoring/SKILL.md) | Runbooks executable at 3 a.m.: ordered checks, decision points, rollback, verify-from-outside |
+| [sre-change-safety](skills/infrastructure/sre-change-safety/SKILL.md) | Safe production changes: blast radius, reversible steps, rollback triggers, expand-contract migrations |
 
 ## Productivity
 
